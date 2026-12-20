@@ -18,3 +18,10 @@
 
 
 Lembrando que ainda que nos temos que adicionar um flag no bgg evpn signaling.
+
+  ![alt text](https://github.com/Alessandrobsdx/EVPN-VPWS/blob/main/evos-bgp.png)
+
+  ![alt text](https://github.com/Alessandrobsdx/EVPN-VPWS/blob/main/evos2-bgp.png)
+
+
+  
