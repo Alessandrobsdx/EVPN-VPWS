@@ -31,5 +31,11 @@ Checando bgp em ambos os PES.
 
   ![alt text](https://github.com/Alessandrobsdx/EVPN-VPWS/blob/main/evos2-bgp-evpn.png)
 
+Agora vamos verificar se o evpn esta up.
+
+
+ ![alt text](https://github.com/Alessandrobsdx/EVPN-VPWS/blob/main/evos-vpws.png)
+
+  ![alt text](https://github.com/Alessandrobsdx/EVPN-VPWS/blob/main/evos2-vpws.png)
 
   
