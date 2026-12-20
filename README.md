@@ -5,7 +5,8 @@
 
  ![alt text](https://github.com/Alessandrobsdx/EVPN-VPWS/blob/main/topologia.png)
 
- A comunicação entre o CPE14 e CPE15, será realizada pela vlan 550, dessa vez não teremos switch direto pelo pelos PES (eVOS) e (eVOS2).
+ A comunicação entre o CPE14 e CPE15, será realizada pela vlan 550, dessa vez não teremos switch direto pelo porta dos PES (eVOS) e (eVOS2).
+
  Vamos verificar as configurações do (eVOS).
- 
-(eVOS)
+  ![alt text](https://github.com/Alessandrobsdx/EVPN-VPWS/blob/main/topologia.png)
+
