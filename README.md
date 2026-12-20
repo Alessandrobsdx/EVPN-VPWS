@@ -10,3 +10,5 @@
  Vamos verificar as configurações do (eVOS).
   ![alt text](https://github.com/Alessandrobsdx/EVPN-VPWS/blob/main/evos.png)
 
+ Configurações do (eVOS2).
+  ![alt text](https://github.com/Alessandrobsdx/EVPN-VPWS/blob/main/evos2.png)
