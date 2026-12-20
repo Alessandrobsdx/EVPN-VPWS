@@ -24,6 +24,12 @@ Lembrando que ainda que nos temos que adicionar um flag no bgg evpn signaling.
   ![alt text](https://github.com/Alessandrobsdx/EVPN-VPWS/blob/main/evos2-bgp.png)
 
 
+Checando bgp em ambos os PES.
+
+
+ ![alt text](https://github.com/Alessandrobsdx/EVPN-VPWS/blob/main/evos-bgp-evpn.png)
+
+  ![alt text](https://github.com/Alessandrobsdx/EVPN-VPWS/blob/main/evos2-bgp-evpn.png)
 
 
   
