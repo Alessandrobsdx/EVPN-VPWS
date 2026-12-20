@@ -38,4 +38,7 @@ Agora vamos verificar se o evpn esta up.
 
   ![alt text](https://github.com/Alessandrobsdx/EVPN-VPWS/blob/main/evos2-vpws.png)
 
+
+  Nos CPES vamos fazer teste de ping entre ambos se e pegar o arp.
+
   
