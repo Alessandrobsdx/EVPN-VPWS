@@ -15,3 +15,6 @@
  Configurações do (eVOS2).
  
   ![alt text](https://github.com/Alessandrobsdx/EVPN-VPWS/blob/main/evos2.png)
+
+
+Lembrando que ainda que nos temos que adicionar um flag no bgg evpn signaling.
